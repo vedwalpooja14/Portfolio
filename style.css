@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #ffffff;
+  color: #222;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: #ff7a00;
+}
+
+header .logo {
+  font-family: 'Playfair Display', serif;
+  color: white;
+}
+
+header nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-img {
+  width: 180px;
+  border-radius: 50%;
+  border: 6px solid #ffb400;
+  margin-bottom: 20px;
+}
+
+.hero h2 {
+  font-size: 36px;
+  font-family: 'Playfair Display', serif;
+}
+
+.hero span {
+  color: #ff7a00;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #555;
+  margin: 10px 0 25px;
+}
+
+.cv-btn {
+  padding: 15px 40px;
+  font-size: 16px;
+  background: #ff7a00;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+/* SECTIONS */
+section {
+  padding: 80px 60px;
+  text-align: center;
+}
+
+section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+/* SKILLS */
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.skill {
+  width: 150px;
+  padding: 25px;
+  border-radius: 15px;
+  background: #fff3e0;
+  transition: 0.3s;
+}
+
+.skill i {
+  font-size: 40px;
+  color: #ff7a00;
+  margin-bottom: 10px;
+}
+
+.skill:hover {
+  background: #ff7a00;
+  color: white;
+}
+
+.skill:hover i {
+  color: white;
+}
+
+/* WORKING */
+.working {
+  background: #ffb400;
+  color: #222;
+}
+
+/* CONTACT */
+.contact-icons a {
+  font-size: 32px;
+  margin: 0 15px;
+  color: #ff7a00;
+}
+
+/* FOOTER */
+footer {
+  background: #222;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
